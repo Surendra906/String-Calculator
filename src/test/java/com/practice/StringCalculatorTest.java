@@ -24,4 +24,8 @@ void anyAmountOfNumbersReturnsSum() {
     assertEquals(6, calculator.add("1,2,3"));
     assertEquals(10, calculator.add("1,2,3,4"));
 }
+@Test 
+void newlineCanbeUsedAsDelimiter() {
+    assertEquals(6, calculator.add("1\n2,3"));
+}
 }
