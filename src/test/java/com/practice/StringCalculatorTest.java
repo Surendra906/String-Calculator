@@ -1,23 +1,27 @@
-package com.pratice;
+package com.practice;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class StringCalculatorTest {
+       private final StringCalculator calculator = new StringCalculator();
 
     @Test
     void emptyStringReturnsZero() {
-        StringCalculator calculator = new StringCalculator();
         assertEquals(0, calculator.add(""));
     }
     @Test
 void singleNumberReturnsItsValue() {
-    StringCalculator calculator = new StringCalculator();
     assertEquals(1, calculator.add("1"));
 }
 @Test
 void twoNumbersSeparatedByCommaReturnsSum() {
-    StringCalculator calculator = new StringCalculator();
     assertEquals(3, calculator.add("1,2"));
+}
+
+@Test
+void anyAmountOfNumbersReturnsSum() {
+    assertEquals(6, calculator.add("1,2,3"));
+    assertEquals(10, calculator.add("1,2,3,4"));
 }
 }
