@@ -28,4 +28,8 @@ void anyAmountOfNumbersReturnsSum() {
 void newlineCanbeUsedAsDelimiter() {
     assertEquals(6, calculator.add("1\n2,3"));
 }
+@Test
+void customDelimiterSpecifiedAtStartIsSupported() {
+    assertEquals(6, calculator.add("//;\n1;2;3"));
+}
 }
