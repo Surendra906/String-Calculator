@@ -10,4 +10,9 @@ class StringCalculatorTest {
         StringCalculator calculator = new StringCalculator();
         assertEquals(0, calculator.add(""));
     }
+    @Test
+void singleNumberReturnsItsValue() {
+    StringCalculator calculator = new StringCalculator();
+    assertEquals(1, calculator.add("1"));
+}
 }
